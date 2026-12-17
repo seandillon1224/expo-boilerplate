@@ -598,6 +598,8 @@ const REMOVAL = Object.freeze({
     'docs/template-init.md',
     // The template end-to-end test (#56) only makes sense on the template itself.
     'scripts/template-e2e.js',
+    // The hub's loop settings (seandillon1224/hub) are for the template repo only.
+    '.hub.toml',
   ],
   edits: [
     {

@@ -59,6 +59,7 @@ The self-delete manifest is `REMOVAL` in `scripts/init.js`; like the rewrite man
 entry must match on `main` (the drift guard in `scripts/__tests__/init.test.ts` checks it).
 
 - `scripts/init.js`, `scripts/__tests__/init.test.ts`, this doc
+- `.hub.toml`, the template repo's own work-loop settings
 - the `init` script in `package.json`
 - the `bun run init` quick-start line and the "Template init" docs entry in `README.md`
 - the whole "Template" section of `docs/commands.md` (the `bun run init` and `template:e2e`
