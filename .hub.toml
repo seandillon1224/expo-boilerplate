@@ -1,0 +1,6 @@
+# Settings for the hub's shared ship-next loop (seandillon1224/hub, DESIGN.md D7).
+# Template-only: `bun run init` deletes this file, like the other files only the template itself uses.
+gate    = "bun run lint && bun run typecheck && bun run format:check && bun run knip && bun run test"
+merge   = "pr-auto"
+workers = 1
+verdict = []

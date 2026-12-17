@@ -467,6 +467,7 @@ describe('planRemoval (fixture strings)', () => {
         'scripts/__tests__/init.test.ts': '',
         'docs/template-init.md': '',
         'scripts/template-e2e.js': '',
+        '.hub.toml': '',
         'package.json':
           '{\n  "scripts": {\n    "init": "node scripts/init.js",\n    "doctor": "node scripts/doctor.js",\n    "template:e2e": "node scripts/template-e2e.js",\n  }\n}',
         'README.md':
